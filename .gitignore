@@ -1,0 +1,6 @@
+*.pth
+!*_fold*_best.pth
+*.npz
+predictions/
+memory_log_*.csv
+*.zip

@@ -1,0 +1,2 @@
+fold,completed,epochs_trained,best_epoch,best_val_loss,best_val_dice,best_val_iou,training_time_minutes,mean_epoch_minutes,num_parameters
+4,True,100,90,0.09314999228343368,0.8886519537369411,0.8155200349539519,373.03927173217136,3.7303927173217137,16550672

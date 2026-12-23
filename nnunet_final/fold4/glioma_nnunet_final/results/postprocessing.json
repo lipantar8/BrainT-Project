@@ -1,0 +1,10 @@
+{
+  "min_component_voxels": 500,
+  "et_min_voxels": 100,
+  "folds": [
+    4
+  ],
+  "patients": 200,
+  "mean_dice_before": 0.8714394514691166,
+  "mean_dice_after": 0.8728080108294805
+}
