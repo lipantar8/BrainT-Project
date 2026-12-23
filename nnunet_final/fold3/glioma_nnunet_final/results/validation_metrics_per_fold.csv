@@ -1,0 +1,6 @@
+fold,region,Dice,IoU,HD_mm,HD95_mm
+3,Whole tumor,0.9292,0.8751,20.1598,7.1153
+3,Tumor core,0.9035,0.8472,13.3944,7.4511
+3,Necrotic core,0.7588,0.6778,18.4917,12.6571
+3,FLAIR hyperintensity,0.8333,0.7441,22.8734,8.7521
+3,Enhancing tumor,0.846,0.775,19.8468,13.1137
